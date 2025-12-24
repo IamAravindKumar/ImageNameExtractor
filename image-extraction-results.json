@@ -1,0 +1,40 @@
+{
+  "scanDate": "2025-11-04T15:00:37.306Z",
+  "basePath": "./test-images",
+  "totalFolders": 4,
+  "totalImages": 8,
+  "folders": {
+    "photos/vacation": {
+      "fullPath": "test-images/photos/vacation",
+      "imageCount": 2,
+      "images": [
+        "beach.jpg",
+        "mountain.png"
+      ]
+    },
+    "photos": {
+      "fullPath": "test-images/photos",
+      "imageCount": 2,
+      "images": [
+        "family_photo.jpeg",
+        "portrait.webp"
+      ]
+    },
+    "screenshots": {
+      "fullPath": "test-images/screenshots",
+      "imageCount": 2,
+      "images": [
+        "screen1.gif",
+        "screen2.bmp"
+      ]
+    },
+    "test-images (root)": {
+      "fullPath": "./test-images",
+      "imageCount": 2,
+      "images": [
+        "sample1.jpg",
+        "sample2.png"
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "image-name-extractor",
+  "version": "1.0.0",
+  "description": "A Node.js script to extract image names from folders and subfolders, grouped by folder name",
+  "main": "imageExtractor.js",
+  "scripts": {
+    "start": "node imageExtractor.js",
+    "test": "node imageExtractor.js ./test-images",
+    "install-deps": "npm install xlsx"
+  },
+  "keywords": [
+    "images",
+    "file-extraction",
+    "folder-scanning",
+    "excel-export"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "path": "^0.12.7",
+    "xlsx": "^0.18.5"
+  }
+}
